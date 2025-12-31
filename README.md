@@ -2,7 +2,9 @@
 
 **Using New York's Citibike Saturation as a Reference Model for POGOH**
 
-A Python-based analysis of mature and emerging bikeshare systems to understand how scale and saturation impact user behavior and inform expansion strategies.
+![Banner featuring both NYC Citibikes and Pittsburgh's POGOH system](https://github.com/agtrinidad/90800-A2-final-project-hnz/blob/a3379f9b907e3a6b1ee1a83f77b35e654f45ad03/data/CITIBIKE-POGOH.png)
+
+A Python-based analysis of two mature and emerging bikeshare systems, both in older American cities, to understand how scale and saturation impact user behavior and inform expansion strategies.
 
 ---
 
