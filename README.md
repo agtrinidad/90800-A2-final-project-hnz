@@ -10,6 +10,8 @@ A Python-based analysis of mature and emerging bikeshare systems to understand h
 
 This study examines the stark contrast between New York City's mature CitiBike system (2,000+ stations) and Pittsburgh's emerging POGOH system (60 stations) to understand how system scale affects ridership patterns and user behavior. By analyzing September 2025 data from both systems, this research provides actionable insights for POGOH's expansion strategy and explores what a fully saturated bikeshare system looks like.
 
+NOTE: Due to size constaints, data is not packaged together with this project. It may be accessed using the link below.
+
 ### Key Research Questions
 
 1. How does station density affect usage patterns in saturated vs. emerging systems?
